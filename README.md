@@ -1,12 +1,10 @@
-# Home Anime — Releases
+# HOME-ANIME-RELEASES
 
-Repositorio público de distribución de versiones instalables de **Home Anime**.
+Repositorio público de distribución oficial de **Home Anime**.
 
-- Aplicación: Android
-- Identificador: `com.homeanime.app`
-- Descargas: pestaña [Releases](https://github.com/gusty-a/HOME-ANIME-RELEASES/releases)
-- Código fuente: se mantiene en un repositorio privado independiente.
+- Contiene únicamente versiones compiladas de la aplicación Android y sus sumas SHA-256.
+- Las versiones se publican automáticamente desde el repositorio privado `gusty-a/HOME-ANIME`.
+- La aplicación consulta las publicaciones mediante la API pública de GitHub Releases.
+- El código fuente y los secretos de firma permanecen en el repositorio privado.
 
-La aplicación consulta este repositorio para detectar nuevas versiones. Cada publicación debe incluir `app-release.apk` como archivo adjunto del Release.
-
-Las actualizaciones se instalan mediante el instalador oficial de Android y siempre requieren confirmación del usuario.
+Para descargar una versión, visitá la sección [Releases](https://github.com/gusty-a/HOME-ANIME-RELEASES/releases).
